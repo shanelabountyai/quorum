@@ -1,5 +1,12 @@
 # NEXT
 
+## 2026-12-12 (scheduled run): project write-up
+
+- **Built:** `docs/BRIEF.md` ("Quorum in Brief", opens with the At-a-glance block) and `docs/WRITEUP.md` (technical write-up), on branch `docs/writeup-2026-12-11` cut from `main` `ed0aff3`. Docs only; every claim cites a decision, file or PR; the D-2 receipt limit and the D-24 "what the numbers mean" caveat are stated in both files.
+- **Decided:** D-67 (format taken from batch-A write-ups because the countersign/speed-to-lead reference returned 403; week three "not verified"; not deployed per the 2026-10-27 cost review; model-fit check not askable unattended).
+- **Left open (Shane):** review and merge the draft PR (never merged by the agent, D-6); rename the files if countersign's layout differs; confirm which `CLOSEOUT.md` "By hand" items are done (not verified here).
+- **Gate:** no markdown lint script (`lint` is ESLint over code); diff is 4 markdown files. CI: `ci.yml` `paths-ignore` skips docs-only pushes and PRs, so no run is expected; last code CI on `main` `ed0aff3` green (run 48149151996).
+
 ## ▶ 2026-11-16: PR #2 (`followups`) retargeted to `main` and merged up to date; Shane reviews and decides
 
 Done unattended by the cleanup swarm; **never merged by the agent**. PR #2 base changed `kickoff` → `main` (owner-approved). `origin/main` merged into `followups` (56cd42f, a merge commit, no rebase, no force-push), 5 conflicts resolved: the desk, meeting and vote pages keep main's design system and carry the PR's desk 404, proxy revocation and special-assessment sections on `Section`/`Notice`/`Pill`/`EmptyState` (D-66 c).
